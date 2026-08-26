@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danielamunye22-lang.github.io/sitemap.xml
